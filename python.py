@@ -418,6 +418,26 @@ print(h)'''
 # print(h)
 
 
+'''f="abcdefghijklmnopqrstuvwxyz"    
+k="this is not a pangram"
+s="the quick brown fox jumps over the lazy dog"
+
+al='abcdefghijklmnopqrstuvwxyz'
+
+l={}
+for i in al:
+    if i in f:
+        if i in l:
+            l[i]+=1
+        else:
+            l[i]=1
+    else:
+        l[i]=0
+    
+if l[i]==0:
+    print('False')
+else:
+    print('True')'''
    
         
     
